@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641461087877",
+    "project_id": "janaushadhi-80e08",
+    "storage_bucket": "janaushadhi-80e08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641461087877:android:badb16df6978b64228c3ec",
+        "android_client_info": {
+          "package_name": "com.example.janaushadhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8xJjM0ZZFN_wcS8K4pVr_sKzCCJ44WUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
